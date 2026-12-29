@@ -1,0 +1,28 @@
+[build-system]
+requires=["hatchling>=1.27"]
+build-backend="hatchling.build"
+[project]
+name="naijaclean"
+version="0.1.0"
+description="Offline Nigerian data cleaning, validation and quality reports"
+readme="README.md"
+authors=[{name="Akinwunmi Akinsulere"}]
+license="MIT AND CC-BY-4.0"
+license-files=["LICENSE","NOTICE.md"]
+requires-python=">=3.10"
+dependencies=["phonenumberslite>=9,<10"]
+[project.optional-dependencies]
+tables=["pandas>=2,<4"]
+dev=["pandas>=2,<4","pytest","pytest-cov","hypothesis","mypy","ruff","build","mkdocs-material","nbclient","ipykernel"]
+[project.scripts]
+naijaclean="naijaclean.cli:main"
+[tool.hatch.build.targets.sdist]
+include=[".github","src","tests","docs","examples","tools","*.md","LICENSE","mkdocs.yml","pyproject.toml"]
+[tool.pytest.ini_options]
+pythonpath=["src"]
+addopts="--cov=naijaclean --cov-report=term-missing --cov-fail-under=90"
+[tool.mypy]
+ignore_missing_imports=true
+check_untyped_defs=true
+[tool.ruff]
+extend-exclude=["*.ipynb"]

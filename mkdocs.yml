@@ -1,0 +1,11 @@
+site_name: NaijaClean
+theme:
+  name: material
+  font: false
+nav:
+  - Start here: index.md
+  - API and scoring: api.md
+  - Sources: sources.md
+  - Design and review: architecture.md
+  - Performance: performance.md
+  - FAQ: faq.md

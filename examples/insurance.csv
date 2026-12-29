@@ -1,0 +1,4 @@
+policy,name,amount,date,state,lga
+P01,  Example-A  ,"₦20,500.00",31/01/2025,lagos,Ikeja
+P02,Example-B,(NGN 1500),03/04/2025,Ogun,Ikeja
+P03,Example-C,"1,2",29/02/2025,FCT,AMAC

@@ -1,0 +1,61 @@
+<html lang="en"><meta charset="utf-8"><title>NaijaClean audit</title><h1>Data quality audit</h1><h2>rows</h2><pre>4</pre><h2>columns</h2><pre>5</pre><h2>dtypes</h2><pre>{
+  &quot;name&quot;: &quot;str&quot;,
+  &quot;phone&quot;: &quot;str&quot;,
+  &quot;state&quot;: &quot;str&quot;,
+  &quot;lga&quot;: &quot;str&quot;,
+  &quot;date&quot;: &quot;str&quot;
+}</pre><h2>missing</h2><pre>{
+  &quot;name&quot;: 0,
+  &quot;phone&quot;: 1,
+  &quot;state&quot;: 0,
+  &quot;lga&quot;: 0,
+  &quot;date&quot;: 0
+}</pre><h2>missing_pct</h2><pre>{
+  &quot;name&quot;: 0.0,
+  &quot;phone&quot;: 25.0,
+  &quot;state&quot;: 0.0,
+  &quot;lga&quot;: 0.0,
+  &quot;date&quot;: 0.0
+}</pre><h2>excessive</h2><pre>[]</pre><h2>duplicates</h2><pre>1</pre><h2>invalid</h2><pre>{
+  &quot;phone&quot;: 2,
+  &quot;name&quot;: 0,
+  &quot;date&quot;: 2,
+  &quot;location&quot;: 2
+}</pre><h2>checked</h2><pre>{
+  &quot;phone&quot;: 3,
+  &quot;name&quot;: 4,
+  &quot;date&quot;: 4,
+  &quot;location&quot;: 4
+}</pre><h2>formatting</h2><pre>{
+  &quot;phone&quot;: 1,
+  &quot;name&quot;: 1,
+  &quot;date&quot;: 1,
+  &quot;location&quot;: 1
+}</pre><h2>weights</h2><pre>{
+  &quot;missing&quot;: 1.0,
+  &quot;duplicates&quot;: 1.0,
+  &quot;invalid&quot;: 1.0,
+  &quot;formatting&quot;: 1.0
+}</pre><h2>failures_and_opportunities</h2><pre>{
+  &quot;missing&quot;: [
+    1,
+    20
+  ],
+  &quot;duplicates&quot;: [
+    1,
+    4
+  ],
+  &quot;invalid&quot;: [
+    6,
+    15
+  ],
+  &quot;formatting&quot;: [
+    4,
+    9
+  ]
+}</pre><h2>score</h2><pre>71.39</pre><h2>recommendations</h2><pre>[
+  &quot;Review source records for missing fields.&quot;,
+  &quot;Compare repeat rows before merging.&quot;,
+  &quot;Review rejected or ambiguous values against source records.&quot;,
+  &quot;Review normalized columns before adoption.&quot;
+]</pre></html>

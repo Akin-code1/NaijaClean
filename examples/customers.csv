@@ -1,0 +1,5 @@
+name,phone,state,lga,date
+ Sample-A ,0803 456 7890,Lagos,Ikeja,31/12/2024
+Sample-B,0803XXXXXXX,Ogun,Ikeja,03/04/2024
+Sample-B,0803XXXXXXX,Ogun,Ikeja,03/04/2024
+Sample-C,N/A,FCT,AMAC,2024-02-29

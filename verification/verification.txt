@@ -1,0 +1,35 @@
+NaijaClean 0.1.0 local verification — macOS arm64
+CPython 3.12.16 / Pandas 3.1.2
+______________ coverage: platform darwin, python 3.12.16-final-0 _______________
+
+Name                           Stmts   Miss  Cover   Missing
+------------------------------------------------------------
+src/naijaclean/__init__.py        16      0   100%
+src/naijaclean/cli.py             55      3    95%   19-20, 70
+src/naijaclean/currency.py        17      0   100%
+src/naijaclean/dates.py           31      1    97%   15
+src/naijaclean/duplicates.py      32      0   100%
+src/naijaclean/geography.py       48      0   100%
+src/naijaclean/missing.py         19      0   100%
+src/naijaclean/names.py           11      0   100%
+src/naijaclean/phone.py           21      0   100%
+src/naijaclean/report.py          23      0   100%
+src/naijaclean/tables.py         103      0   100%
+------------------------------------------------------------
+TOTAL                            376      4    99%
+Required test coverage of 90% reached. Total coverage: 98.94%
+803 passed in 1.43s
+CPython 3.10.22 / Pandas 2.3.3
+------------------------------------------------------------
+TOTAL                            376      4    99%
+Required test coverage of 90% reached. Total coverage: 98.94%
+803 passed in 1.27s
+Executed notebooks
+examples/01_insurance.ipynb
+examples/02_survey.ipynb
+examples/03_customers.ipynb
+examples/04_ecommerce.ipynb
+examples/05_financial.ipynb
+Passed: Ruff lint and format, mypy src, README doctests, MkDocs strict, Twine strict, external wheel smoke tests with and without Pandas.
+4da07220ba0422afee1f88498192637d13cae71fc6050be639a3f1cd7ff6efc5  dist/naijaclean-0.1.0-py3-none-any.whl
+7287f2d3c81fbc10696889fa415bbc2e1f2e5a154ca14b727a8b994d6d3893a4  dist/naijaclean-0.1.0.tar.gz
